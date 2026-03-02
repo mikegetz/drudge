@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	charm.land/lipgloss/v2 v2.0.0
-	github.com/mikegetz/godrudge v1.6.2
+	github.com/mikegetz/godrudge v1.6.6
 	github.com/mmcdole/gofeed v1.3.0
 	golang.org/x/term v0.40.0
 )
